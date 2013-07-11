@@ -4,8 +4,8 @@ These tools might not be production quality - they may not be reviewed, may not 
 
 Current directories include:
 
-captions (for tools related to captions)
-logging (for tools related to logging)
-Data Analysis (for tools related to data cleaning, data analysis and general research)
+* captions (for tools related to captions)
+* logging (for tools related to logging)
+* Data Analysis (for tools related to data cleaning, data analysis and general research)
 
 You could imagine a scenario where something that starts out used informally from this repo eventually gets adopted into the edx-platform repo. But not everything will have to go that route.
