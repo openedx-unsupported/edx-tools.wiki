@@ -20,7 +20,11 @@ These tools might not be production quality - they may not be reviewed, may not 
 * branch-drift (tools related to github and difference between branches and master)
 
 
-***Dear Contributors:*** Please update the [[Index of Tools in this Repository]] with a short description of your tool.
+### How to Contribute
+
+Make a pull request with your script to the branch.
+
+After your pull request has been merged, please lease update the [[Index of Tools in this Repository]] with a short description of your tool.
 
 The broader edX community has also contributed scripts for working with the edX platform to other repositories. 
 
