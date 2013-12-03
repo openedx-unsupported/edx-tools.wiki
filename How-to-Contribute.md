@@ -6,3 +6,7 @@ If you have a tool for working with the edX platform that you would like to shar
 If you already host your tool in another repository, simply update the master [[Index of edX Tools in other Repositories]] with a link to your script and a short description.
 
 Thank you!
+
+See also:
+* [[Description of this Repository]]
+* [[Home]]
