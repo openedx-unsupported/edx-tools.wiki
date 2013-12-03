@@ -1,5 +1,5 @@
 ### Overview
-The purpose of this wiki page is to create one central listing of tools for working with the edX platform, hosted both in this repository [edx/edx-tools](https://github.com/edx/edx-tools) and in other public repositories.
+The purpose of this wiki page is to create one central listing of tools for working with the edX platform, hosted both in this repository ([edx/edx-tools](https://github.com/edx/edx-tools)) and in other public repositories.
 
 If you have created a tool for working with the edX platform, and would like to share it with the broader edX community, please feel free to add it to one of the lists below.
 
