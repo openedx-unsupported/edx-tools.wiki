@@ -2,7 +2,7 @@
 The purpose of this wiki page is to create one central listing of useful tools created by the broader edX community, both in [this repository](https://github.com/edx/edx-tools) and in other public repositories.
 
 * [[Index of Tools in this Repository]]
-* [[Index of Tools in other Repositories]]
+* [[Index of edXTools in other Repositories]]
 
 ### Description of edx/edx-tools
 This repository contains a collection of miscellaneous tools for use with the edX platform.
@@ -23,14 +23,6 @@ Some people have also contributed relevant tools to other repositories. We welco
 * logging (for tools related to logging)
 * transcoding (tools to assist with transcoding of videos on AWS)
 * branch-drift (tools related to github and difference between branches and master)
-
-### Index of Tools in This Repository (edx/edx-tools)
-* [ please contribute! ]
-
-### Index of Tools in Other Repositories:
-* [ please contribute! ]
-* Format: name , link , purpose , author , date contributed
-* Example: 
 
 ### Other Links
 * edx-code mailing list: https://groups.google.com/forum/#!forum/edx-code
