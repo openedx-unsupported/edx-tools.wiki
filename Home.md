@@ -3,20 +3,20 @@ The purpose of this wiki page is to create one central listing of useful tools c
 
 ### Index of edX Tools
 * [[Index of Tools in this Repository]]
-* [[Index of edXTools in other Repositories]]
+* [[Index of edX Tools in other Repositories]]
 
-### Description of edx/edx-tools
+### Description of This Repository (edx/edx-tools)
 This repository contains a collection of miscellaneous tools for use with the edX platform.
 
 These tools might not be production quality - they may not be reviewed, may not do error-handling, etc. Use at your own risk. Please also feel free to contribute tools that are useful to you. Almost anything will get merged.
 
 (Some tools that start out used informally from this repository may eventually get adopted into the main edx-platform repository, but this is not necessarily the general intent.)
 
-***Dear Contributors:*** 
+***Dear Contributors:*** Please update the [[Index of Tools in this Repository]] with a short description of your tool.
 
-Please update the listing below with a short description of your tool.
+The broader edX community has also contributed scripts for working with the edX platform to other repositories. 
 
-Some people have also contributed relevant tools to other repositories. We welcome links to such tools added to the master Index of Tools in Other Repositories, below.
+We welcome links to such tools added to the master [[Index of edX Tools in other Repositories]].
 
 ### Directories in this Repository (edx/edx-tools)
 * analytics (tools relevant to research and analysis of edX)
