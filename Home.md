@@ -1,7 +1,7 @@
 ### Overview
 The purpose of this wiki page is to create one central listing of useful tools created by the broader edX community, both in [this repository](https://github.com/edx/edx-tools) and in other public repositories.
 
-### Index of edX Tools
+### Index of Tools for Working with the edX Platform
 * [[Index of Tools in this Repository]]
 * [[Index of edX Tools in other Repositories]]
 
