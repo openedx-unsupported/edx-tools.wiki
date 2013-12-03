@@ -6,7 +6,7 @@ This repository contains a collection of miscellaneous tools for use with the ed
 
 These tools might not be production quality - they may not be reviewed, may not do error-handling, etc. Use at your own risk. Please also feel free to contribute tools that are useful to you. Almost anything will get merged.
 
-You could imagine a scenario where something that starts out used informally from this repo eventually gets adopted into the edx-platform repo. But not everything will have to go that route.
+(Some tools that start out used informally from this repository may eventually get adopted into the main edx-platform repository, but this is not necessarily the general intent.)
 
 ***Dear Contributors:*** 
 
