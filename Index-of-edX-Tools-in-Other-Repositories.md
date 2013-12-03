@@ -4,4 +4,5 @@
 
 See also:
 * [[Index of Tools in This Repository]]
+* [[How to Contribute]]
 * [[Home]]
