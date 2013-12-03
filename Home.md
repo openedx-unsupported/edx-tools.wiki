@@ -8,7 +8,9 @@ These tools might not be production quality - they may not be reviewed, may not 
 
 You could imagine a scenario where something that starts out used informally from this repo eventually gets adopted into the edx-platform repo. But not everything will have to go that route.
 
-Dear Contributors: please update the listing below with a short description of your tool.
+***Dear Contributors:*** 
+
+Please update the listing below with a short description of your tool.
 
 Some people have also contributed relevant tools to other repositories. We welcome links to such tools added to the master Index of Tools in Other Repositories, below.
 
