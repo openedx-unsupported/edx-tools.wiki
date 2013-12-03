@@ -1,4 +1,4 @@
-This repository [edx/edx-tools](https://github.com/edx/edx-tools) contains a collection of miscellaneous tools for use with the edX platform.
+This repository ([edx/edx-tools](https://github.com/edx/edx-tools)) contains a collection of miscellaneous tools for use with the edX platform.
 
 These tools might not be production quality - they may not be reviewed, may not do error-handling, etc. Use at your own risk. Please also feel free to contribute tools that are useful to you. Almost anything will get merged.
 
