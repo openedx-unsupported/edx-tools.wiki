@@ -3,5 +3,5 @@
 * Example:
 
 See also:
-* [[Index of Tools in edx/edx-tools]]
+* [[Index of Tools in This Repository]]
 * [[Home]]
