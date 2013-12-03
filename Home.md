@@ -5,16 +5,24 @@ These tools might not be production quality - they may not be reviewed, may not 
 
 You could imagine a scenario where something that starts out used informally from this repo eventually gets adopted into the edx-platform repo. But not everything will have to go that route.
 
-## Directories in this repository
+Some people have also contributed relevant tools to other repositories. The purpose of this wiki page is to create one central listing of all the tools, that is easy to update by anyone in the larger community.
 
+### Directories in this Repository (edx/edx-tools)
 * analytics (tools relevant to research and analysis of edX)
 * captions (for tools related to captions)
 * logging (for tools related to logging)
 * transcoding (tools to assist with transcoding of videos on AWS)
 * branch-drift (tools related to github and difference between branches and master)
 
-## Tools in this repository:
+### Index of Tools in This Repository (edx/edx-tools)
 * [ please contribute! ]
 
-## Tools in other repositories:
+### Index of Tools in Other Repositories:
 * [ please contribute! ]
+* Format: name , link , purpose , author , date contributed
+* Example: 
+
+### Other Links
+* edx-code mailing list: https://groups.google.com/forum/#!forum/edx-code
+* openedx-analytics discussion forum: https://groups.google.com/forum/#!forum/openedx-analytics
+* openedx-studio mailing list: https://groups.google.com/forum/#!forum/openedx-studio
