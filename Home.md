@@ -12,7 +12,7 @@ These tools might not be production quality - they may not be reviewed, may not 
 
 (Some tools that start out used informally from this repository may eventually get adopted into the main edx-platform repository, but this is not necessarily the general intent.)
 
-### Directories in this Repository (edx/edx-tools)
+#### Directories
 * analytics (tools relevant to research and analysis of edX)
 * captions (for tools related to captions)
 * logging (for tools related to logging)
@@ -20,7 +20,7 @@ These tools might not be production quality - they may not be reviewed, may not 
 * branch-drift (tools related to github and difference between branches and master)
 
 
-### How to Contribute
+#### How to Contribute
 
 Make a pull request with your script to the branch.
 
