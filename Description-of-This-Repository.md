@@ -12,5 +12,7 @@ These tools might not be production quality - they may not be reviewed, may not 
 * branch-drift (tools related to github and difference between branches and master)
 
 See also:
+* [[Index of Tools in this Repository]]
+* [[Index of edX Tools in other Repositories]]
 * [[How to Contribute]]
 * [[Home]]
