@@ -5,7 +5,7 @@ The purpose of this wiki page is to create one central listing of tools for work
 * [[Index of Tools in this Repository]]
 * [[Index of edX Tools in other Repositories]]
 
-These wiki pages are public, and we welcome contributions from the broader community. If you have created a tool that you would like to share, please feel free to publish it here, as described in [[How to Contribute]].
+These wiki pages are public, and we welcome contributions from the broader community. If you have created a tool that you would like to share, please feel free to publish it here. For more information, see [[How to Contribute]].
 
 
 ### Other Links
