@@ -22,9 +22,8 @@ These tools might not be production quality - they may not be reviewed, may not 
 
 #### How to Contribute
 
-Make a pull request with your script to the branch.
-
-After your pull request has been merged, please lease update the [[Index of Tools in this Repository]] with a short description of your tool.
+1. Make a pull request with your script to the branch.
+2. After your pull request has been merged, please lease update the [[Index of Tools in this Repository]] with a short description of your tool.
 
 The broader edX community has also contributed scripts for working with the edX platform to other repositories. 
 
