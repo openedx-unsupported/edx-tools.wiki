@@ -2,8 +2,8 @@
 The purpose of this wiki page is to create one central listing of tools for working with the edX platform, hosted both in this repository ([edx/edx-tools](https://github.com/edx/edx-tools)) and in other public repositories. For more information, see [[Description of This Repository]].
 
 ### Index of Tools for Working with the edX Platform
-* [[Index of Tools in this Repository]]
-* [[Index of edX Tools in other Repositories]]
+* [[Index of Tools in This Repository]]
+* [[Index of edX Tools in Other Repositories]]
 
 These wiki pages are public, and we welcome contributions from the broader community. If you have created a tool that you would like to share, please feel free to publish it here. For more information, see [[How to Contribute]].
 
