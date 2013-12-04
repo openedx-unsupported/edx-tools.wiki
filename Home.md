@@ -18,11 +18,11 @@ This wiki contains one central listing of tools for working with the edX platfor
   <tr>
     <td><i>To contribute, specify: Name of Script</i></td>
     <td><i><a href="http://reposito.ry/path/to/script.py">script.py</a></i></td>
-    <td><i>repository</i></td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td><i>Choose a difficulty indicator: Easy/Medium/Advanced</i></td>
+    <td><i>Repository or hosting site</i></td>
+    <td><i>Short description of your script</i> </td>
+    <td><i>Author's name and/or website</i></td>
+    <td><i>Date script was last updated</i> </td>
+    <td><i>Choose a difficulty-of-use indicator: Easy/Medium/Advanced</i></td>
   </tr>
 </table>
 
