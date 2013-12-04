@@ -16,12 +16,12 @@ This wiki contains one central listing of tools for working with the edX platfor
     <td>Medium</td>
   </tr>
   <tr>
-    <td>...</td>
-    <td>...</td>
-    <td>...</td>
-    <td>...</td>
-    <td>...</td>
-    <td>...</td>
+    <td><i>...</i></td>
+    <td><i>...</i></td>
+    <td><i>...</i></td>
+    <td><i>...</i></td>
+    <td><i>...</i></td>
+    <td><i>...</i></td>
     <td>Easy</td>
   </tr>
   <tr>
