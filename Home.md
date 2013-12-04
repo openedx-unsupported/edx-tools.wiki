@@ -16,13 +16,13 @@ This wiki contains one central listing of tools for working with the edX platfor
     <td>Medium</td>
   </tr>
   <tr>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>Easy</i></td>
+    <td>...</td>
+    <td>...</td>
+    <td>...</td>
+    <td>...</td>
+    <td>...</td>
+    <td>...</td>
+    <td>Easy</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -31,7 +31,7 @@ This wiki contains one central listing of tools for working with the edX platfor
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td><i>Medium</i></td>
+    <td>Medium</td>
   </tr>
   <tr>
     <td><i>...</i></td>
