@@ -4,13 +4,14 @@ This wiki contains one central listing of tools for working with the edX platfor
 
 <table style="width: 100%">
   <tr>
-    <th>Name of Tool</th><th>Link</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
+    <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
   </tr>
   <tr>
     <td>Course Parser - course.py</td>
     <td><a href="https://github.com/edx/edx-tools/course.py">course.py</a> </td>
+    <td>edx/edx-tools</td>
     <td>mainly for interpreting course data from MongoDB </td>
-    <td>David Glance ([@dglance](https://github.com/dglance))</td>
+    <td>David Glance (<a href="https://github.com/dglance">dglance</a>)</td>
     <td>Aug 02, 2013</td>
     <td>Medium</td>
   </tr>
