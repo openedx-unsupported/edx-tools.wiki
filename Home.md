@@ -40,7 +40,7 @@ This wiki contains a centralized listing of shared tools for working with the ed
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td><i>Advanced</i></td>
+    <td>Advanced</td>
   </tr>
   <tr>
     <td><i>Name of script</i></td>
