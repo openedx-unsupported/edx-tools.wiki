@@ -58,7 +58,7 @@ These wiki pages are public, and we welcome contributions from the broader commu
 If you have created a tool that you would like to share, please feel free to publish it here. For more information, see [[How to Contribute]].
 
 ### See Also
-* Description of the edx/edx-tools repository in [[How to Contribute]]
+* description of the edx/edx-tools repository in [[How to Contribute]]
 * edx-code mailing list: https://groups.google.com/forum/#!forum/edx-code
 * openedx-analytics discussion forum: https://groups.google.com/forum/#!forum/openedx-analytics
 * openedx-studio mailing list: https://groups.google.com/forum/#!forum/openedx-studio
