@@ -7,6 +7,8 @@ If you already host your tool in another repository, simply update the master [[
 
 Thank you!
 
+## Description of This Repository
+
 This repository ([edx/edx-tools](https://github.com/edx/edx-tools)) contains a collection of miscellaneous tools for use with the edX platform.
 
 These tools might not be production quality - they may not be reviewed, may not do error-handling, etc. Use at your own risk. Please also feel free to contribute tools that are useful to you. Almost anything will get merged.
@@ -21,7 +23,5 @@ These tools might not be production quality - they may not be reviewed, may not 
 * branch-drift (tools related to github and difference between branches and master)
 
 See also:
-* [[Index of Tools in this Repository]]
-* [[Index of edX Tools in other Repositories]]
-* [[How to Contribute]]
+* [[Index of edX Tools]]
 * [[Home]]
