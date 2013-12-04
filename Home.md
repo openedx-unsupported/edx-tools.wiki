@@ -7,7 +7,7 @@ These wiki pages are public, and we welcome contributions from the broader commu
 
 
 ### Other Links
-* Description of edX tools [[Description of This Repository]]
+* description of the edx/edx-tools repository in [[How to Contribute]]
 * edx-code mailing list: https://groups.google.com/forum/#!forum/edx-code
 * openedx-analytics discussion forum: https://groups.google.com/forum/#!forum/openedx-analytics
 * openedx-studio mailing list: https://groups.google.com/forum/#!forum/openedx-studio
