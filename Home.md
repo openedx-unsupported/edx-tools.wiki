@@ -16,8 +16,8 @@ This wiki contains one central listing of tools for working with the edX platfor
     <td>Medium</td>
   </tr>
   <tr>
-    <td><i>Please Contribute: Name</i></td>
-    <td><i><a href="link">link</a></i></td>
+    <td><i>Please Contribute: Name of script</i></td>
+    <td><i><a href="http://reposito.ry/path/to/script.py">script.py</a></i></td>
     <td><i>repository</i></td>
     <td> </td>
     <td> </td>
