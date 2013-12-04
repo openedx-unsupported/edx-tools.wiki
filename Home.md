@@ -4,7 +4,7 @@ This wiki contains one central listing of tools for working with the edX platfor
 
 | Name of Tool  | Link to Tool  | Description | Author | Date Contributed | Difficulty of Use |
 | ------------- |---------------|-------------|--------|------------------|-------------------|
-| Course Parser       | [course.py](https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py)           |   David Glance (https://github.com/dglance)          |        |                  |                   |
+| Course Parser       | [course.py](https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py)           |   David Glance ([@dglance](https://github.com/dglance))          |        |                  |                   |
 
 These wiki pages are public, and we welcome contributions from the broader community. If you have created a tool that you would like to share, please feel free to publish it here. For more information, see [[How to Contribute]].
 
