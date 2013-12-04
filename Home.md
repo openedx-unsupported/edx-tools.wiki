@@ -16,7 +16,7 @@ This wiki contains one central listing of tools for working with the edX platfor
     <td>Medium</td>
   </tr>
   <tr>
-    <td>Please Contribute: Name</td>
+    <td><i>Please Contribute: Name</i></td>
     <td>[Link](link) </td>
     <td> </td>
     <td> </td>
