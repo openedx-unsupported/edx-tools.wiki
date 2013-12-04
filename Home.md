@@ -2,19 +2,29 @@ This wiki contains one central listing of tools for working with the edX platfor
 
 ### Index of Tools for Working with the edX Platform
 
-| Name of Tool  | Link to Tool  | Description | Author | Date Contributed | Difficulty of Use |
+|   | Link to Tool  |  |  |  |  |
 | ------------- |---------------|-------------|--------|------------------|-------------------|
-| Course Parser - course.py      | [https://github.com/edx/edx-tools/course.py](https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py)           |   mainly for interpreting course data from MongoDB         |   David Glance ([@dglance](https://github.com/dglance))     |       Aug 02, 2013           | Medium                   |
+|       |           |          |        |                  |                   |
 
 <table>
   <tr>
-    <th>ID</th><th>Name</th><th>Rank</th>
+    <th>Name of Tool</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
   </tr>
   <tr>
-    <td>1</td><td>Tom Preston-Werner</td><td>Awesome</td>
+    <td>Course Parser - course.py</td>
+    <td>[https://github.com/edx/edx-tools/course.py](https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py) </td>
+    <td>mainly for interpreting course data from MongoDB </td>
+    <td>David Glance ([@dglance](https://github.com/dglance))</td>
+    <td>Aug 02, 2013</td>
+    <td>Medium</td>
   </tr>
   <tr>
-    <td>2</td><td>Albert Einstein</td><td>Nearly as awesome</td>
+    <td>Please Contribute: Name</td>
+    <td>[Link](link) </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
   </tr>
 </table>
 
