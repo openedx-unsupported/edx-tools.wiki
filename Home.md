@@ -2,13 +2,11 @@ This wiki contains one central listing of tools for working with the edX platfor
 
 ### Index of Tools for Working with the edX Platform
 
-These wiki pages are public, and we welcome contributions from the broader community. If you have created a tool that you would like to share, please feel free to publish it here. For more information, see [[How to Contribute]].
-
-
 | Name of Tool  | Link to Tool  | Description | Author | Date Contributed | Difficulty of Use |
 | ------------- |---------------|-------------|--------|------------------|-------------------|
 | My tool       | a             |             |        |                  |                   |
 
+These wiki pages are public, and we welcome contributions from the broader community. If you have created a tool that you would like to share, please feel free to publish it here. For more information, see [[How to Contribute]].
 
 ### See Also
 * description of the edx/edx-tools repository in [[How to Contribute]]
