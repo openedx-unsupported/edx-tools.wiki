@@ -2,13 +2,9 @@ This wiki contains one central listing of tools for working with the edX platfor
 
 ### Index of Tools for Working with the edX Platform
 
-|   | Link to Tool  |  |  |  |  |
-| ------------- |---------------|-------------|--------|------------------|-------------------|
-|       |           |          |        |                  |                   |
-
 <table>
   <tr>
-    <th>Name of Tool</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
+    <th>Name of Tool</th><th>Link</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
   </tr>
   <tr>
     <td>Course Parser - course.py</td>
