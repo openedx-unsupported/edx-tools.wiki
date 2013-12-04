@@ -1,4 +1,4 @@
-This wiki contains one central listing of tools for working with the edX platform, hosted both in this repository ([edx/edx-tools](https://github.com/edx/edx-tools)) and in other public repositories. 
+This wiki contains a centralized listing of shared tools for working with the edX platform, hosted both in this repository ([edx/edx-tools](https://github.com/edx/edx-tools)) and in other public repositories. 
 
 ### Index of Tools for Working with the edX Platform
 
