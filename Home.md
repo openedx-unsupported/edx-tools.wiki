@@ -22,7 +22,7 @@ This wiki contains one central listing of tools for working with the edX platfor
     <td> </td>
     <td> </td>
     <td> </td>
-    <td> </td>
+    <td></i>Easy/Medium/Advanced</i></td>
   </tr>
 </table>
 
