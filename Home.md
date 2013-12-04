@@ -17,7 +17,8 @@ This wiki contains one central listing of tools for working with the edX platfor
   </tr>
   <tr>
     <td><i>Please Contribute: Name</i></td>
-    <td>[Link](link) </td>
+    <td><i><a href="link">link</a></i></td>
+    <td><i>repository</i></td>
     <td> </td>
     <td> </td>
     <td> </td>
