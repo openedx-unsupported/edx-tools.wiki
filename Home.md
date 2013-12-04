@@ -8,7 +8,7 @@ This wiki contains one central listing of tools for working with the edX platfor
   </tr>
   <tr>
     <td>Course Parser - course.py</td>
-    <td>[https://github.com/edx/edx-tools/course.py](https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py) </td>
+    <td><a href="https://github.com/edx/edx-tools/course.py">https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py</a> </td>
     <td>mainly for interpreting course data from MongoDB </td>
     <td>David Glance ([@dglance](https://github.com/dglance))</td>
     <td>Aug 02, 2013</td>
