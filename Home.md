@@ -45,7 +45,7 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>Repository or hosting site</i></td>
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
-    <td><i>Date script was last updated</i> </td>
+    <td><i>Date script was contributed or last updated</i> </td>
   </tr>
 </table>
 
@@ -96,7 +96,7 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>Repository or hosting site</i></td>
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
-    <td><i>Date script was last updated</i> </td>
+    <td><i>Date script was contributed or last updated</i> </td>
   </tr>
 </table>
 
@@ -140,7 +140,7 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>Repository or hosting site</i></td>
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
-    <td><i>Date script was last updated</i> </td>
+    <td><i>Date script was contributed or last updated</i> </td>
   </tr>
 </table>
 
