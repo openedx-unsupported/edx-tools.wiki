@@ -4,12 +4,12 @@ This wiki contains a centralized listing of shared tools for working with the ed
 
 Tools are divided into three categories, based on how ready they are for public consumption, how well they are documented, and how much setup they may require for a new user. 
 - Green (easy to use / plug-and-play), 
-- Yellow (may require some technical skills to set up), and 
-- Red (probably requires Advanced technical skills or domain knowledge)
+- Yellow (medium difficulty / may require some technical skills to set up), and 
+- Red (advanced difficulty / probably requires advanced technical skills or domain knowledge to use)
 
 When adding a new tool, please estimate the difficulty level, and place in the appropriate table below.
 
-#### Code: Green Tools -- Easy to Use
+#### "Code: Green" Tools -- Plug-and-Play
 <table style="width: 100%">
   <tr style="background-color: green; color: green">
     <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
@@ -61,7 +61,7 @@ When adding a new tool, please estimate the difficulty level, and place in the a
   </tr>
 </table>
 
-#### Code: Yellow Tools -- Medium Difficulty of Use
+#### "Code: Yellow" Tools -- Some Setup Required
 
 <table style="width: 100%">
   <tr style="background-color: green; color: green">
@@ -121,13 +121,13 @@ When adding a new tool, please estimate the difficulty level, and place in the a
     <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
   </tr>
   <tr>
-    <td>Course Parser - course.py</td>
-    <td><a href="https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py">course.py</a> </td>
-    <td>edx/edx-tools</td>
-    <td>A tool for interpreting course data from MongoDB </td>
-    <td>David Glance (<a href="https://github.com/dglance">dglance</a>)</td>
-    <td>Aug 02, 2013</td>
-    <td>Code: Red</td>
+    <td>Public edX Studio Vagrant image</td>
+    <td>link to image </td>
+    <td>code.edx.org</td>
+    <td>Public edX Studio Vagrant image </td>
+    <td>edX</td>
+    <td>August</td>
+    <td>Red</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -136,7 +136,7 @@ When adding a new tool, please estimate the difficulty level, and place in the a
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>Code: Red</td>
+    <td>Red</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -145,7 +145,7 @@ When adding a new tool, please estimate the difficulty level, and place in the a
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>Code: Red</td>
+    <td>Red</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -154,7 +154,7 @@ When adding a new tool, please estimate the difficulty level, and place in the a
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>Code: Red</td>
+    <td>Red</td>
   </tr>
   <tr>
     <td><i>Name of script</i></td>
@@ -163,7 +163,7 @@ When adding a new tool, please estimate the difficulty level, and place in the a
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
     <td><i>Date script was last updated</i> </td>
-    <td><i>Difficulty-of-use indicator: Code-Red</i></td>
+    <td><i>Difficulty-of-use indicator: Red</i></td>
   </tr>
 </table>
 
