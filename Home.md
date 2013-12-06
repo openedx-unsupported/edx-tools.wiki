@@ -16,15 +16,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
   </tr>
   <tr>
-    <td>Hello World hello_edX.py</td>
-    <td><a href="https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py">hello-edx.py</a> </td>
-    <td>edx/edx-tools</td>
-    <td>A simple python script that prints "Hello edX"</td>
-    <td>The edX Master (<a href="https://github.com/dglance">dglance</a>)</td>
-    <td>Not yet</td>
-    <td>GREEN</td>
-  </tr>
-  <tr>
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
