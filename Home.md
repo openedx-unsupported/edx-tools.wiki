@@ -9,6 +9,8 @@ Tools are divided into three categories, based on how ready they are for public 
 
 When adding a new tool, please estimate the difficulty level, and place in the appropriate table below.
 
+----
+
 #### GREEN -- Plug-and-Play
 <table style="width: 100%">
   <tr style="background-color: green; color: green">
