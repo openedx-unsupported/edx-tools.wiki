@@ -63,6 +63,9 @@ When adding a new tool, please estimate the difficulty level, and place in the a
   </tr>
 </table>
 
+
+----
+
 #### YELLOW -- Some Setup Required
 
 <table style="width: 100%">
@@ -112,9 +115,13 @@ When adding a new tool, please estimate the difficulty level, and place in the a
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
     <td><i>Date script was last updated</i> </td>
-    <td><i>Difficulty-of-use indicator: Yellow</i></td>
+    <td><i>Difficulty-of-use indicator: YELLOW</i></td>
   </tr>
 </table>
+
+
+----
+
 
 #### RED -- Advanced
 
@@ -160,9 +167,15 @@ When adding a new tool, please estimate the difficulty level, and place in the a
   </tr>
 </table>
 
+
+----
+
 These wiki pages are public, and we welcome contributions from the broader community. 
 
 If you have created a tool that you would like to share, please feel free to publish it here. For more information, see [[How to Contribute]].
+
+
+----
 
 ### See Also
 * description of the edx/edx-tools repository in [[How to Contribute]]
