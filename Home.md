@@ -9,7 +9,7 @@ Tools are divided into three categories, based on how ready they are for public 
 
 When adding a new tool, please estimate the difficulty level, and place in the appropriate table below.
 
-#### "Code: Green" Tools -- Plug-and-Play
+#### GREEN -- Plug-and-Play
 <table style="width: 100%">
   <tr style="background-color: green; color: green">
     <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
@@ -61,7 +61,7 @@ When adding a new tool, please estimate the difficulty level, and place in the a
   </tr>
 </table>
 
-#### "Code: YELLOW" Tools -- Some Setup Required
+#### YELLOW -- Some Setup Required
 
 <table style="width: 100%">
   <tr style="background-color: green; color: green">
@@ -114,7 +114,7 @@ When adding a new tool, please estimate the difficulty level, and place in the a
   </tr>
 </table>
 
-#### "Code: RED" Tools -- Advanced
+#### RED -- Advanced
 
 <table style="width: 100%">
   <tr>
