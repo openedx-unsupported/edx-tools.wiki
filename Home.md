@@ -7,7 +7,6 @@ Tools are divided into three categories, based on how ready they are for public 
 - YELLOW: Medium difficulty of use / requires some technical skills to set up. Some documentation and testing.
 - RED: advanced difficulty / requires advanced technical skills or domain knowledge to use. Not much documentation or not fully tested -- use at your own risk!
 
-When adding a new tool, please estimate the difficulty level, and place in the appropriate table below.
 
 ----
 
@@ -169,6 +168,8 @@ When adding a new tool, please estimate the difficulty level, and place in the a
 
 
 ----
+
+### Contributions
 
 These wiki pages are public, and we welcome contributions from the broader community. 
 
