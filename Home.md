@@ -1,6 +1,6 @@
 This wiki contains a centralized listing of shared tools for working with the edX platform, hosted both in this repository ([edx/edx-tools](https://github.com/edx/edx-tools)) and in other public repositories. 
 
-### Index of Tools for Working with the edX Platform
+### List of Shared Tools for Working with the edX Platform
 
 Tools are divided into three categories, based on how ready they are for public consumption, how well they are documented, and how much setup they may require for a new user. 
 - GREEN (easy to use) -- plug-and-play. Well documented and tested.
