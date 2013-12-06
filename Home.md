@@ -108,7 +108,7 @@ Tools are divided into three categories, based on how ready they are for public 
 
 <table style="width: 100%">
   <tr>
-    <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
+    <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th>
   </tr>
   <tr>
     <td><i>...</i></td>
