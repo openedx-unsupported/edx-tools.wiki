@@ -49,7 +49,7 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
     <td><i>Date script was last updated</i> </td>
-    <td><i>Difficulty-of-use indicator: GREEN</i></td>
+    <td><i>GREEN</i></td>
   </tr>
 </table>
 
@@ -105,7 +105,7 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
     <td><i>Date script was last updated</i> </td>
-    <td><i>Difficulty-of-use indicator: YELLOW</i></td>
+    <td><i>YELLOW</i></td>
   </tr>
 </table>
 
@@ -153,7 +153,7 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
     <td><i>Date script was last updated</i> </td>
-    <td><i>Difficulty-of-use indicator: RED</i></td>
+    <td><i>RED</i></td>
   </tr>
 </table>
 
