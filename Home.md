@@ -3,9 +3,9 @@ This wiki contains a centralized listing of shared tools for working with the ed
 ### Index of Tools for Working with the edX Platform
 
 Tools are divided into three categories, based on how ready they are for public consumption, how well they are documented, and how much setup they may require for a new user. 
-- GREEN (Easy to use) -- Plug-and-play. Well documented and tested.
-- YELLOW (Medium difficulty of use) -- Requires some technical skills to set up. Some documentation and testing.
-- RED (Advanced) -- Requires advanced technical skills or domain knowledge to use. Not much documentation or not fully tested; use at your own risk.
+- GREEN (easy to use) -- Plug-and-play. Well documented and tested.
+- YELLOW (medium difficulty of use) -- Requires some technical skills to set up. Some documentation and testing.
+- RED (advanced) -- Requires advanced technical skills or domain knowledge to use. Not much documentation or not fully tested; use at your own risk.
 
 
 ----
