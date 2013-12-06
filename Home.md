@@ -2,8 +2,8 @@ This wiki contains a centralized listing of shared tools for working with the ed
 
 ### Index of Tools for Working with the edX Platform
 
-<table style="width: 100%; color: green">
-  <tr>
+<table style="width: 100%; background-color: green">
+  <tr style="background-color: green; color: green">
     <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
   </tr>
   <tr>
