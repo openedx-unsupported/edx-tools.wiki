@@ -5,7 +5,7 @@ This wiki contains a centralized listing of shared tools for working with the ed
 Tools are divided into three categories, based on how ready they are for public consumption, how well they are documented, and how much setup they may require for a new user. 
 - GREEN (Easy to use) -- Plug-and-play. Well documented and tested.
 - YELLOW (Medium difficulty of use) -- Requires some technical skills to set up. Some documentation and testing.
-- RED (Advanced difficulty) -- Requires advanced technical skills or domain knowledge to use. Not much documentation or not fully tested; use at your own risk!
+- RED (Advanced) -- Requires advanced technical skills or domain knowledge to use. Not much documentation or not fully tested; use at your own risk!
 
 
 ----
