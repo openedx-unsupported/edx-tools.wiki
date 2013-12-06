@@ -13,7 +13,7 @@ Tools are divided into three categories, based on how ready they are for public 
 #### GREEN -- Plug-and-Play
 <table style="width: 100%">
   <tr style="background-color: green; color: green">
-    <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
+    <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -22,7 +22,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>GREEN</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -31,7 +30,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>GREEN</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -40,7 +38,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>GREEN</td>
   </tr>
   <tr>
     <td><i>Name of script</i></td>
@@ -49,7 +46,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
     <td><i>Date script was last updated</i> </td>
-    <td><i>GREEN</i></td>
   </tr>
 </table>
 
@@ -60,7 +56,7 @@ Tools are divided into three categories, based on how ready they are for public 
 
 <table style="width: 100%">
   <tr style="background-color: green; color: green">
-    <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th><th>Difficulty of Use</th>
+    <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th>
   </tr>
   <tr>
     <td>Course Parser - course.py</td>
@@ -69,7 +65,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td>A tool for interpreting course data from MongoDB </td>
     <td>David Glance (<a href="https://github.com/dglance">dglance</a>)</td>
     <td>Aug 02, 2013</td>
-    <td>YELLOW</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -78,7 +73,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>YELLOW</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -87,7 +81,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>YELLOW</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -96,7 +89,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>YELLOW</td>
   </tr>
   <tr>
     <td><i>Name of script</i></td>
@@ -105,7 +97,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
     <td><i>Date script was last updated</i> </td>
-    <td><i>YELLOW</i></td>
   </tr>
 </table>
 
@@ -126,7 +117,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>RED</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -135,7 +125,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>RED</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -144,7 +133,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
-    <td>RED</td>
   </tr>
   <tr>
     <td><i>Name of script</i></td>
@@ -153,7 +141,6 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>Short description of script</i> </td>
     <td><i>Author's name and/or website</i></td>
     <td><i>Date script was last updated</i> </td>
-    <td><i>RED</i></td>
   </tr>
 </table>
 
