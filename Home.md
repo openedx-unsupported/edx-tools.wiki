@@ -67,20 +67,26 @@ Tools are divided into three categories, based on how ready they are for public 
     <td>Aug 02, 2013</td>
   </tr>
   <tr>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
+    <td>Branch Drift - drift.py</td>
+    <td><a href="https://github.com/edx/edx-tools/blob/master/branch-drift/drift.py">drift.py</a></td>
+    <td>edx/edx-tools</td>
+    <td>Within a repo, measure how different two branches are.</td>
+    <td>Sef Kloninger</td>
+    <td>11-July-2013</td>
   </tr>
   <tr>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
+    <td>Transcoding helper utilities</td>
+    <td><a href="https://github.com/edx/edx-tools/tree/master/transcoding">transcoding</a></td>
+    <td>edx/edx-tools</td>
+    <td>Some simple tools to help drive Amazon's elastic transcoder to get video assets in the right format.  Mostly just thin wrappers around boto.
+<ul>
+<li><strong>listbucket.py</strong> - dump bucket contents</li>
+<li><strong>start-transcodes.py</strong> - given a set of videos, kick off a slew of transcoding jobs with the same settings</li>
+<li><strong>set-s3-metadata.py</strong> - to download correctly you need to set the content disposition for videos, otherwise they will be played in-browser.  Given a set of videos, set the disposition for all</li>
+</ul>
+Unfortunately these have a lot of hardcoding in them, to use you'll need to edit the source.</td>
+    <td>Sef Kloninger</td>
+    <td>8-June-2013</td>
   </tr>
   <tr>
     <td><i>...</i></td>
