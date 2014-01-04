@@ -16,12 +16,12 @@ Tools are divided into three categories, based on how ready they are for public 
     <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th>
   </tr>
   <tr>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
+    <td>Dump Databases</td>
+    <td><a href="https://github.com/sefk/dump-dbs">dump-dbs</a></td>
+    <td>sefk/dump-dbs</td>
+    <td>Nightly database dumps of production databases. Nicely driven by a YML configuration file to control things like dump type (mysql or mongo), compression, sanitizing via sed commands. Intended to be run from a nightly cron job, see the <a href="https://github.com/sefk/dump-dbs/blob/master/README.md">README</a></td>
+    <td><i>Sef Kloninger</i></td>
+    <td><i>27-October-2013</i></td>
   </tr>
   <tr>
     <td><i>...</i></td>
