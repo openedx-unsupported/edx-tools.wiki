@@ -117,12 +117,12 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
     <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th>
   </tr>
   <tr>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
+    <td>Parse and Store edX Tracking Logs as MoocDB</td>
+    <td><a href="https://github.com/paepcke/json_to_relation">json_to_relation</a></td>
+    <td>paepche/json_to_relation</td>
+    <td>Set of python scripts to load edX tracking logs into a mysql database using the MOOCdb schema.  Currently under active development so likely to change.</td>
+    <td>Andreas Paepcke</td>
+    <td></td>
   </tr>
   <tr>
     <td><i>...</i></td>
