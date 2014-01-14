@@ -24,12 +24,12 @@ Tools are divided into three categories, based on how ready they are for public 
     <td><i>27-October-2013</i></td>
   </tr>
   <tr>
+    <td>RuQL, a Ruby-embedded question language</td>
+    <td><a href="https://github.com/saasbook/ruql">ruql</a></td>
+    <td>Simple DSL embedded in Ruby for creating multiple-choice and other short-answer questions.  The questions can be rendered to "EdXML", HTML 5, JSON (eg for use with <a href="https://github.com/dose78/moocRP">MOOCrp</a>), <a href="home.gna.org/auto-qcm/‎">AutoQCM</a> (for generating machine-scorable Scantron-style exam sheets), and more.  Requires Ruby >=1.8.6 and Rubygems.</td>
     <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
+    <td>Armando Fox</td>
+    <td>13-January-2014</td>
   </tr>
   <tr>
     <td><i>...</i></td>
