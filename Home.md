@@ -32,6 +32,14 @@ Tools are divided into three categories, based on how ready they are for public 
     <td>13-January-2014</td>
   </tr>
   <tr>
+    <td><i>Presentation to edXML</i></td>
+    <td><i><a href="https://github.com/edx/pres2edxml">https://github.com/edx/pres2edxml</a></i></td>
+    <td><i>Repository or hosting site</i></td>
+    <td><i>Converts a PDF of a presentation to a sequential in edXML for import into Studio or similar. </i> </td>
+    <td><i>http://mitros.org/p</i></td>
+    <td><i>26 Feb 2014</i> </td>
+  </tr>
+  <tr>
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
