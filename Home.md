@@ -97,6 +97,14 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
     <td>8-June-2013</td>
   </tr>
   <tr>
+    <td>clean_cs_users.py</td>
+    <td><a href="https://github.com/edx/edx-tools/blob/master/forums/clean_cs_users.py">clean_cs_users.py</a></td>
+    <td>edx/edx-tools</td>
+    <td>Administrative utility to remove invalid / unreachable user data from the comments service MongoDB instance</td>
+    <td>Jim Abramson</td>
+    <td>March 21 2014</td>
+  </tr>
+  <tr>
     <td><i>...</i></td>
     <td><i>...</i></td>
     <td><i>...</i></td>
