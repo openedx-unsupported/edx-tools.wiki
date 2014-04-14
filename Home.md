@@ -113,6 +113,14 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
     <td><i>...</i></td>
   </tr>
   <tr>
+    <td>edx_data_scripts</td>
+    <td><a href="https://github.com/dcoetzee/edx_data_scripts">edx_data_scripts</a></td>
+    <td>dcoetzee/edx_data_scripts</td>
+    <td>Scripts to anonymize and import edX data dumps into MySQL/mongodb</td>
+    <td>Derrick Coetzee</td>
+    <td>April 2013</td>
+  </tr>
+  <tr>
     <td><i>Name of script</i></td>
     <td><i><a href="http://reposito.ry/path/to/script.py">script.py</a></i></td>
     <td><i>Repository or hosting site</i></td>
