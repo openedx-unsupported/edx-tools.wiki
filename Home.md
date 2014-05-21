@@ -149,11 +149,11 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
     <td></td>
   </tr>
   <tr>
-    <td><i>edx-bundle</i></td>
-    <td><a href="http://github.com/saasbook/edx-bundle>edx-bundle</a></td>
-    <td><a href="http://github.com/saasbook/edx-bundle>edx-bundle</a></td>
+    <td>edx-bundle</td>
+    <td><a href="http://github.com/saasbook/edx-bundle">edx-bundle</a></td>
+    <td><a href="http://github.com/saasbook/edx-bundle">edx-bundle</a></td>
     <td>Modify an edX course so videos can be streamed from local storage (vs. the Internet)</td>
-    <td>Armando Fox</td>
+    <td><a href="http://github.com/armandofox">Armando Fox</a></td>
     <td>May 20, 2014</td>
   </tr>
   <tr>
