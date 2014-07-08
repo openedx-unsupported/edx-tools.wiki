@@ -163,9 +163,12 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
 
 These wiki pages are public, and we welcome contributions from the broader community. 
 
-If you have created a tool that you would like to share, please feel free to publish it here. 
+If you have created a tool that you would like to share, please feel free to publish it here.
+For more information, see [[How to Contribute]].
 
-For more information, see [[How to Contribute]] or email @stroilova.
+You can share tools hosted in external repositories just by editing this page and adding it to the appropriate section (GREEN/YELLOW/RED). 
+
+If you have any questions, please contact <a href="https://github.com/stroilova">Olga Stroilova</a>.
 
 
 ----
