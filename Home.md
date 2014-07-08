@@ -14,41 +14,41 @@ Tools are divided into three categories, based on how ready they are for public 
 ----
 
 #### GREEN -- Plug-and-Play
-1. **Dump Databases**
+1. **Dump Databases** - https://github.com/sefk/dump-dbs
+ * Description:  Nightly database dumps of production databases. Nicely driven by a YML configuration file to control things like dump type (mysql or mongo), compression, sanitizing via sed commands. Intended to be run from a nightly cron job, see the <a href="https://github.com/sefk/dump-dbs/blob/master/README.md">README</a>
  * Link: <a href="https://github.com/sefk/dump-dbs">dump-dbs</a>
  * Repository:  sefk/dump-dbs
- * Description:  Nightly database dumps of production databases. Nicely driven by a YML configuration file to control things like dump type (mysql or mongo), compression, sanitizing via sed commands. Intended to be run from a nightly cron job, see the <a href="https://github.com/sefk/dump-dbs/blob/master/README.md">README</a>
  * Author:  Sef Kloninger
  * Date Contributed:  27-October-2013
  
 
-2. **Name of Tool**
+2. **RuQL, a Ruby-embedded question language** - https://rubygems.org/gems/ruql
+ * Description: Simple DSL embedded in Ruby for creating multiple-choice and other short-answer questions.  The questions can be rendered to "EdXML", HTML 5, JSON (eg for use with <a href="https://github.com/dose78/moocRP">MOOCrp</a>), <a href="home.gna.org/auto-qcm/‎">AutoQCM</a> (for generating machine-scorable Scantron-style exam sheets), and more.  Requires Ruby >=1.8.6 and Rubygems.
  * Link: <a href="https://rubygems.org/gems/ruql">ruql</a> on RubyGems
  * Repository: <a href="https://github.com/saasbook/ruql">armandofox/ruql</a>
- * Description: Simple DSL embedded in Ruby for creating multiple-choice and other short-answer questions.  The questions can be rendered to "EdXML", HTML 5, JSON (eg for use with <a href="https://github.com/dose78/moocRP">MOOCrp</a>), <a href="home.gna.org/auto-qcm/‎">AutoQCM</a> (for generating machine-scorable Scantron-style exam sheets), and more.  Requires Ruby >=1.8.6 and Rubygems.
  * Author: Armando Fox
  * Date Contributed: 13-January-2014
 
 
 
-3. **Presentation to edXML**
+3. **Presentation to edXML** - https://github.com/edx/pres2edxml
+ * Description: Converts a PDF of a presentation to a sequential in edXML for import into Studio or similar.
  * Link: <a href="https://github.com/edx/pres2edxml">https://github.com/edx/pres2edxml</a>
  * Repository: edX
- * Description: Converts a PDF of a presentation to a sequential in edXML for import into Studio or similar.
  * Author: http://mitros.org/p
  * Date Contributed:  26 Feb 2014
 
-4. **Copy and add your tool here**
+4. **Copy and add your tool here** - http://reposito.ry/path/to/script.py
+ * Description: ...
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: ...
- * Description: ...
  * Author: ...
  * Date Contributed: ...
 
-10. **<i>Name of Tool</i>**
+10. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
+ * Description: <i>Short description of script</i>
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: <i>Repository or hosting site</i>
- * Description: <i>Short description of script</i>
  * Author: <i>Author's name, github handle, and/or website</i>
  * Date Contributed: <i>Date script was contributed or last updated</i>
 
