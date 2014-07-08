@@ -120,7 +120,8 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
     <td><a href="https://github.com/McGillX/mongo-conversion">McGillX/mongo-conversion</a></td>
     <td>McGillX</td>
     <td>Python Scripts to convert all edX data packages into MongoDB for analysis (still in progress)</td>
-    <td>Pete Vungoc</td>
+    <td>McGillX, added by <a href=
+"https://github.com/petevungoc">Pete Vungoc</a></td>
     <td>July 2014</td>
   </tr>
   <tr>
