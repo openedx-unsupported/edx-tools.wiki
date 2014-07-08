@@ -165,7 +165,7 @@ These wiki pages are public, and we welcome contributions from the broader commu
 
 If you have created a tool that you would like to share, please feel free to publish it here. 
 
-For more information, see [[How to Contribute]] or email olga@edx.org.
+For more information, see [[How to Contribute]] or email @stroilova.
 
 
 ----
