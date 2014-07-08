@@ -1,7 +1,5 @@
 This wiki contains a centralized listing of shared tools for working with the edX platform, hosted both in this repository ([edx/edx-tools](https://github.com/edx/edx-tools)) and in other public repositories. 
 
-If you would like to share a tool or script you have created, just add it inline below! 
-(Click the Edit button at the top right of this page to modify contents, or email olga@edx.org if questions arise.)
 
 ### List of Tools for Working with the edX Platform
 
@@ -14,6 +12,7 @@ Tools are divided into three categories, based on how ready they are for public 
 ----
 
 #### GREEN -- Plug-and-Play
+
 1. **Dump Databases** - https://github.com/sefk/dump-dbs
  * Description:  Nightly database dumps of production databases. Nicely driven by a YML configuration file to control things like dump type (mysql or mongo), compression, sanitizing via sed commands. Intended to be run from a nightly cron job, see the <a href="https://github.com/sefk/dump-dbs/blob/master/README.md">README</a>
  * Link: <a href="https://github.com/sefk/dump-dbs">dump-dbs</a>
@@ -38,7 +37,7 @@ Tools are divided into three categories, based on how ready they are for public 
  * Author: http://mitros.org/p
  * Date Contributed:  26 Feb 2014
 
-4. **Copy and add your tool here** - http://reposito.ry/path/to/script.py
+4. **Copy and add your tool (GREEN) here** - http://reposito.ry/path/to/script.py
  * Description: ...
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: ...
@@ -106,7 +105,7 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
 "https://github.com/petevungoc">Pete Vungoc</a>
  * Date Contributed: July 8, 2014
 
-7. **Copy and add your tool here** - http://reposito.ry/path/to/script.py
+7. **Copy and add your tool (YELLOW) here** - http://reposito.ry/path/to/script.py
  * Description: ...
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: ...
@@ -123,8 +122,24 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
 
 ----
 
+#### RED -- Advanced
 
-1. **Copy and add your tool here** - http://reposito.ry/path/to/script.py
+
+1. **Parse and Store edX Tracking Logs as MoocDB** - https://github.com/paepcke/json_to_relation
+ * Description: Set of python scripts to load edX tracking logs into a mysql database using the MOOCdb schema.  Currently under active development so likely to change.
+ * Link: <a href="https://github.com/paepcke/json_to_relation">json_to_relation</a>
+ * Repository: paepche/json_to_relation
+ * Author: Andreas Paepcke
+ * Date Contributed: ...
+
+2. **edx-bundle** - http://github.com/saasbook/edx-bundle
+ * Description: Modify an edX course so videos can be streamed from local storage (vs. the Internet)
+ * Link: <a href="http://github.com/saasbook/edx-bundle">edx-bundle</a>
+ * Repository: sassbook/edx-bundle
+ * Author: <a href="http://github.com/armandofox">Armando Fox</a>
+ * Date Contributed: May 20, 2014
+
+3. **Copy and add your tool (RED) here** - http://reposito.ry/path/to/script.py
  * Description: ...
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: ...
@@ -139,45 +154,7 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
  * Date Contributed: <i>Date script was contributed or last updated</i>
 
 
-#### RED -- Advanced
 
-<table style="width: 100%">
-  <tr>
-    <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th>
-  </tr>
-  <tr>
-    <td>Parse and Store edX Tracking Logs as MoocDB</td>
-    <td><a href="https://github.com/paepcke/json_to_relation">json_to_relation</a></td>
-    <td>paepche/json_to_relation</td>
-    <td>Set of python scripts to load edX tracking logs into a mysql database using the MOOCdb schema.  Currently under active development so likely to change.</td>
-    <td>Andreas Paepcke</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>edx-bundle</td>
-    <td><a href="http://github.com/saasbook/edx-bundle">edx-bundle</a></td>
-    <td><a href="http://github.com/saasbook/edx-bundle">edx-bundle</a></td>
-    <td>Modify an edX course so videos can be streamed from local storage (vs. the Internet)</td>
-    <td><a href="http://github.com/armandofox">Armando Fox</a></td>
-    <td>May 20, 2014</td>
-  </tr>
-  <tr>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-  </tr>
-  <tr>
-    <td><i>Name of script</i></td>
-    <td><i><a href="http://reposito.ry/path/to/script.py">script.py</a></i></td>
-    <td><i>Repository or hosting site</i></td>
-    <td><i>Short description of script</i> </td>
-    <td><i>Author's name and/or website</i></td>
-    <td><i>Date script was contributed or last updated</i> </td>
-  </tr>
-</table>
 
 
 ----
@@ -186,7 +163,9 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
 
 These wiki pages are public, and we welcome contributions from the broader community. 
 
-If you have created a tool that you would like to share, please feel free to publish it here. For more information, see [[How to Contribute]].
+If you have created a tool that you would like to share, please feel free to publish it here. 
+
+For more information, see [[How to Contribute]] or email olga@edx.org.
 
 
 ----
