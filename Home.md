@@ -57,85 +57,86 @@ Tools are divided into three categories, based on how ready they are for public 
 
 #### YELLOW -- Some Setup Required
 
-<table style="width: 100%">
-  <tr style="background-color: green; color: green">
-    <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th>
-  </tr>
-  <tr>
-    <td>Course Parser - course.py</td>
-    <td><a href="https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py">course.py</a> </td>
-    <td>edx/edx-tools</td>
-    <td>A tool for interpreting course data from MongoDB </td>
-    <td>David Glance (<a href="https://github.com/dglance">dglance</a>)</td>
-    <td>Aug 02, 2013</td>
-  </tr>
-  <tr>
-    <td>Branch Drift - drift.py</td>
-    <td><a href="https://github.com/edx/edx-tools/blob/master/branch-drift/drift.py">drift.py</a></td>
-    <td>edx/edx-tools</td>
-    <td>Within a repo, measure how different two branches are.</td>
-    <td>Sef Kloninger</td>
-    <td>11-July-2013</td>
-  </tr>
-  <tr>
-    <td>Transcoding helper utilities</td>
-    <td><a href="https://github.com/edx/edx-tools/tree/master/transcoding">transcoding</a></td>
-    <td>edx/edx-tools</td>
-    <td>Some simple tools to help drive Amazon's elastic transcoder to get video assets in the right format.  Mostly just thin wrappers around boto.
+1. **Course Parser - course.py** - https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py
+ * Description: A tool for interpreting course data from MongoDB
+ * Link: <a href="https://github.com/edx/edx-tools/blob/master/analytics/course_events/course.py">course.py</a>
+ * Repository: edx/edx-tools
+ * Author: David Glance (<a href="https://github.com/dglance">dglance</a>)
+ * Date Contributed: Aug 02, 2013
+
+2. **Branch Drift - drift.py** - https://github.com/edx/edx-tools/blob/master/branch-drift/drift.py
+ * Description: Within a repo, measure how different two branches are.
+ * Link: <a href="https://github.com/edx/edx-tools/blob/master/branch-drift/drift.py">drift.py</a>
+ * Repository: edx/edx-tools
+ * Author: Sef Kloninger
+ * Date Contributed: 11-July-2013
+
+3. **Transcoding helper utilities** - https://github.com/edx/edx-tools/tree/master/transcoding
+ * Description: Some simple tools to help drive Amazon's elastic transcoder to get video assets in the right format.  Mostly just thin wrappers around boto.
 <ul>
 <li><strong>listbucket.py</strong> - dump bucket contents</li>
 <li><strong>start-transcodes.py</strong> - given a set of videos, kick off a slew of transcoding jobs with the same settings</li>
 <li><strong>set-s3-metadata.py</strong> - to download correctly you need to set the content disposition for videos, otherwise they will be played in-browser.  Given a set of videos, set the disposition for all</li>
 </ul>
-Unfortunately these have a lot of hardcoding in them, to use you'll need to edit the source.</td>
-    <td>Sef Kloninger</td>
-    <td>8-June-2013</td>
-  </tr>
-  <tr>
-    <td>clean_cs_users.py</td>
-    <td><a href="https://github.com/edx/edx-tools/blob/master/forums/clean_cs_users.py">clean_cs_users.py</a></td>
-    <td>edx/edx-tools</td>
-    <td>Administrative utility to remove invalid / unreachable user data from the comments service MongoDB instance</td>
-    <td>Jim Abramson</td>
-    <td>March 21 2014</td>
-  </tr>
-  <tr>
-    <td>edx_data_scripts</td>
-    <td><a href="https://github.com/dcoetzee/edx_data_scripts">edx_data_scripts</a></td>
-    <td>dcoetzee/edx_data_scripts</td>
-    <td>Scripts to anonymize and import edX data dumps into MySQL/mongodb</td>
-    <td>Derrick Coetzee</td>
-    <td>April 2013</td>
-  </tr>
-  <tr>
-    <td>MongoDB conversion scripts</td>
-    <td><a href="https://github.com/McGillX/mongo-conversion">McGillX/mongo-conversion</a></td>
-    <td>McGillX</td>
-    <td>Python Scripts to convert all edX data packages into MongoDB for analysis (still in progress)</td>
-    <td>McGillX, added by <a href=
-"https://github.com/petevungoc">Pete Vungoc</a></td>
-    <td>July 2014</td>
-  </tr>
-  <tr>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-  </tr>
-  <tr>
-    <td><i>Name of script</i></td>
-    <td><i><a href="http://reposito.ry/path/to/script.py">script.py</a></i></td>
-    <td><i>Repository or hosting site</i></td>
-    <td><i>Short description of script</i> </td>
-    <td><i>Author's name and/or website</i></td>
-    <td><i>Date script was contributed or last updated</i> </td>
-  </tr>
-</table>
+Unfortunately these have a lot of hardcoding in them, to use you'll need to edit the source.
+ * Link: <a href="https://github.com/edx/edx-tools/tree/master/transcoding">transcoding</a>
+ * Repository: edx/edx-tools
+ * Author: Sef Kloninger
+ * Date Contributed: 8-June-2013
+
+4. **clean_cs_users.py** - https://github.com/edx/edx-tools/blob/master/forums/clean_cs_users.py
+ * Description: Administrative utility to remove invalid / unreachable user data from the comments service MongoDB instance
+ * Link: <a href="https://github.com/edx/edx-tools/blob/master/forums/clean_cs_users.py">clean_cs_users.py</a>
+ * Repository: edx/edx-tools
+ * Author: Jim Abramson
+ * Date Contributed: March 21, 2014
+
+5. **edx_data_scripts** - https://github.com/dcoetzee/edx_data_scripts
+ * Description: Scripts to anonymize and import edX data dumps into MySQL/mongodb
+ * Link: <a href="https://github.com/dcoetzee/edx_data_scripts">edx_data_scripts</a>
+ * Repository: dcoetzee/edx_data_scripts
+ * Author: Derrick Coetzee
+ * Date Contributed: April 2013
+
+6. **MongoDB conversion scripts** - https://github.com/McGillX/mongo-conversion
+ * Description: Python Scripts to convert all edX data packages into MongoDB for analysis (still in progress)
+ * Link: <a href="https://github.com/McGillX/mongo-conversion">McGillX/mongo-conversion</a>
+ * Repository: McGillX
+ * Author: McGillX, added by <a href=
+"https://github.com/petevungoc">Pete Vungoc</a>
+ * Date Contributed: July 8, 2014
+
+7. **Copy and add your tool here** - http://reposito.ry/path/to/script.py
+ * Description: ...
+ * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
+ * Repository: ...
+ * Author: ...
+ * Date Contributed: ...
+
+10. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
+ * Description: <i>Short description of script</i>
+ * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
+ * Repository: <i>Repository or hosting site</i>
+ * Author: <i>Author's name, github handle, and/or website</i>
+ * Date Contributed: <i>Date script was contributed or last updated</i>
 
 
 ----
+
+
+1. **Copy and add your tool here** - http://reposito.ry/path/to/script.py
+ * Description: ...
+ * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
+ * Repository: ...
+ * Author: ...
+ * Date Contributed: ...
+
+10. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
+ * Description: <i>Short description of script</i>
+ * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
+ * Repository: <i>Repository or hosting site</i>
+ * Author: <i>Author's name, github handle, and/or website</i>
+ * Date Contributed: <i>Date script was contributed or last updated</i>
 
 
 #### RED -- Advanced
