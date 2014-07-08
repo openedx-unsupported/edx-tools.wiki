@@ -14,51 +14,43 @@ Tools are divided into three categories, based on how ready they are for public 
 ----
 
 #### GREEN -- Plug-and-Play
-<table style="width: 100%">
-  <tr style="background-color: green; color: green">
-    <th>Name of Tool</th><th>Link</th><th>Repository</th><th>Description</th><th>Author</th><th>Date Contributed</th>
-  </tr>
-  <tr>
-    <td>Dump Databases</td>
-    <td><a href="https://github.com/sefk/dump-dbs">dump-dbs</a></td>
-    <td>sefk/dump-dbs</td>
-    <td>Nightly database dumps of production databases. Nicely driven by a YML configuration file to control things like dump type (mysql or mongo), compression, sanitizing via sed commands. Intended to be run from a nightly cron job, see the <a href="https://github.com/sefk/dump-dbs/blob/master/README.md">README</a></td>
-    <td><i>Sef Kloninger</i></td>
-    <td><i>27-October-2013</i></td>
-  </tr>
-  <tr>
-    <td>RuQL, a Ruby-embedded question language</td>
-    <td><a href="https://rubygems.org/gems/ruql">ruql</a> on RubyGems
-    <td><a href="https://github.com/saasbook/ruql">armandofox/ruql</a></td>
-    <td>Simple DSL embedded in Ruby for creating multiple-choice and other short-answer questions.  The questions can be rendered to "EdXML", HTML 5, JSON (eg for use with <a href="https://github.com/dose78/moocRP">MOOCrp</a>), <a href="home.gna.org/auto-qcm/‎">AutoQCM</a> (for generating machine-scorable Scantron-style exam sheets), and more.  Requires Ruby >=1.8.6 and Rubygems.</td>
-    <td>Armando Fox</td>
-    <td>13-January-2014</td>
-  </tr>
-  <tr>
-    <td>Presentation to edXML</td>
-    <td><a href="https://github.com/edx/pres2edxml">https://github.com/edx/pres2edxml</a></td>
-    <td>Repository or hosting site</td>
-    <td>Converts a PDF of a presentation to a sequential in edXML for import into Studio or similar. </td>
-    <td>http://mitros.org/p</td>
-    <td>26 Feb 2014</td>
-  </tr>
-  <tr>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-    <td><i>...</i></td>
-  </tr>
-  <tr>
-    <td><i>Name of script</i></td>
-    <td><i><a href="http://reposito.ry/path/to/script.py">script.py</a></i></td>
-    <td><i>Repository or hosting site</i></td>
-    <td><i>Short description of script</i> </td>
-    <td><i>Author's name and/or website</i></td>
-    <td><i>Date script was contributed or last updated</i> </td>
-  </tr>
-</table>
+1. **Dump Databases**
+ * Link: <a href="https://github.com/sefk/dump-dbs">dump-dbs</a>
+ * Repository:  sefk/dump-dbs
+ * Description:  Nightly database dumps of production databases. Nicely driven by a YML configuration file to control things like dump type (mysql or mongo), compression, sanitizing via sed commands. Intended to be run from a nightly cron job, see the <a href="https://github.com/sefk/dump-dbs/blob/master/README.md">README</a>
+ * Author:  Sef Kloninger
+ * Date Contributed:  27-October-2013
+ 
+
+2. **Name of Tool**
+ * Link: <a href="https://rubygems.org/gems/ruql">ruql</a> on RubyGems
+ * Repository: <a href="https://github.com/saasbook/ruql">armandofox/ruql</a>
+ * Description: Simple DSL embedded in Ruby for creating multiple-choice and other short-answer questions.  The questions can be rendered to "EdXML", HTML 5, JSON (eg for use with <a href="https://github.com/dose78/moocRP">MOOCrp</a>), <a href="home.gna.org/auto-qcm/‎">AutoQCM</a> (for generating machine-scorable Scantron-style exam sheets), and more.  Requires Ruby >=1.8.6 and Rubygems.
+ * Author: Armando Fox
+ * Date Contributed: 13-January-2014
+
+
+
+3. **Presentation to edXML**
+ * Link: <a href="https://github.com/edx/pres2edxml">https://github.com/edx/pres2edxml</a>
+ * Repository: edX
+ * Description: Converts a PDF of a presentation to a sequential in edXML for import into Studio or similar.
+ * Author: http://mitros.org/p
+ * Date Contributed:  26 Feb 2014
+
+4. **Copy and add your tool here**
+ * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
+ * Repository: ...
+ * Description: ...
+ * Author: ...
+ * Date Contributed: ...
+
+10. **<i>Name of Tool</i>**
+ * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
+ * Repository: <i>Repository or hosting site</i>
+ * Description: <i>Short description of script</i>
+ * Author: <i>Author's name, github handle, and/or website</i>
+ * Date Contributed: <i>Date script was contributed or last updated</i>
 
 
 ----
