@@ -1,7 +1,7 @@
 This wiki contains a centralized listing of shared tools for working with the edX platform, hosted both in this repository ([edx/edx-tools](https://github.com/edx/edx-tools)) and in other public repositories. 
 
 If you would like to share a tool or script you have created, just add it inline below! 
-(Click the Edit button at the top right of this page to modify contents, or email olga@edx.org if you're having issues.)
+(Click the Edit button at the top right of this page to modify contents, or email olga@edx.org if questions arise.)
 
 ### List of Tools for Working with the edX Platform
 
