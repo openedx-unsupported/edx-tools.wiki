@@ -35,12 +35,12 @@ Tools are divided into three categories, based on how ready they are for public 
     <td>13-January-2014</td>
   </tr>
   <tr>
-    <td><i>Presentation to edXML</i></td>
-    <td><i><a href="https://github.com/edx/pres2edxml">https://github.com/edx/pres2edxml</a></i></td>
-    <td><i>Repository or hosting site</i></td>
-    <td><i>Converts a PDF of a presentation to a sequential in edXML for import into Studio or similar. </i> </td>
-    <td><i>http://mitros.org/p</i></td>
-    <td><i>26 Feb 2014</i> </td>
+    <td>Presentation to edXML</td>
+    <td><a href="https://github.com/edx/pres2edxml">https://github.com/edx/pres2edxml</a></td>
+    <td>Repository or hosting site</td>
+    <td>Converts a PDF of a presentation to a sequential in edXML for import into Studio or similar. </td>
+    <td>http://mitros.org/p</td>
+    <td>26 Feb 2014</td>
   </tr>
   <tr>
     <td><i>...</i></td>
@@ -114,6 +114,14 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
     <td>Scripts to anonymize and import edX data dumps into MySQL/mongodb</td>
     <td>Derrick Coetzee</td>
     <td>April 2013</td>
+  </tr>
+  <tr>
+    <td>MongoDB conversion scripts</td>
+    <td><a href="https://github.com/McGillX/mongo-conversion">McGillX/mongo-conversion</a></td>
+    <td>McGillX</td>
+    <td>Python Scripts to convert all edX data packages into MongoDB for analysis (still in progress)</td>
+    <td>Pete Vungoc</td>
+    <td>July 2014</td>
   </tr>
   <tr>
     <td><i>...</i></td>
