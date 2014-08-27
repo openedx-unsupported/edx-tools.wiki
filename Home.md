@@ -105,7 +105,23 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
 "https://github.com/petevungoc">Pete Vungoc</a>
  * Date Contributed: July 8, 2014
 
-7. **Copy and add your tool (YELLOW) here** - http://reposito.ry/path/to/script.py
+7. **Course Export Broken Link Checker** - https://github.com/McGillX/utilities/blob/master/scripts/broken_link_detector.py
+ * Description: A script to check for dead hyperlinks and images within your course. Extract your *.tar.gz file and run the script specifying the path to your extracted folder. 
+ * Link: <a href="https://github.com/McGillX/utilities/blob/master/scripts/broken_link_detector.py">McGillX/broken_link_detector.py</a>
+ * Repository: McGillX
+ * Author: McGillX, added by <a href=
+"https://github.com/petevungoc">Pete Vungoc</a>
+ * Date Contributed: August 27, 2014
+
+8. **Zeemaps Image Downloader** - https://github.com/McGillX/utilities/blob/master/scripts/zeemaps_downloader.py
+ * Description: Download all the images submitted by your students in a map on Zeemaps. Uses the *.csv file generated from Zeemaps to download all images on your computer.
+ * Link: <a href="https://github.com/McGillX/utilities/blob/master/scripts/zeemaps_downloader.py">McGillX/zeemaps_downloader.py</a>
+ * Repository: McGillX
+ * Author: McGillX, added by <a href=
+"https://github.com/petevungoc">Pete Vungoc</a>
+ * Date Contributed: August 27, 2014
+
+9. **Copy and add your tool (YELLOW) here** - http://reposito.ry/path/to/script.py
  * Description: ...
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: ...
