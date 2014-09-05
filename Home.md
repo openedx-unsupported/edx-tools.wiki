@@ -97,9 +97,9 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
  * Author: Derrick Coetzee
  * Date Contributed: April 2013
 
-6. **MongoDB conversion scripts** - https://github.com/McGillX/mongo-conversion
+6. **MongoDB conversion scripts** - https://github.com/McGillX/edx-data-research
  * Description: Python Scripts to convert all edX data packages into MongoDB for analysis (still in progress)
- * Link: <a href="https://github.com/McGillX/mongo-conversion">McGillX/mongo-conversion</a>
+ * Link: <a href="https://github.com/McGillX/edx-data-research">McGillX/edx-data-research</a>
  * Repository: McGillX
  * Author: McGillX, added by <a href=
 "https://github.com/petevungoc">Pete Vungoc</a>
