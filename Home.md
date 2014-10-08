@@ -122,14 +122,22 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
 "https://github.com/petevungoc">Pete Vungoc</a>
  * Date Contributed: August 27, 2014
 
-9. **Copy and add your tool (YELLOW) here** - http://reposito.ry/path/to/script.py
+9. **Reporting Scripts**- https://github.com/McGillX/edx-data-research
+ * Description: Python Scripts for data analysis on MongoDB data and generating CSV reports
+ * Link: <a href="https://github.com/McGillX/edx-data-research/tree/master/reporting_scripts">McGillX/edx-data-research/reporting_scripts</a>
+ * Repository: McGillX
+ * Authors: McGillX, added by <a href=
+"https://github.com/ueg1990">Usman Ehtesham Gul</a> 
+ * Date Contributed: October 8, 2014
+
+10. **Copy and add your tool (YELLOW) here** - http://reposito.ry/path/to/script.py
  * Description: ...
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: ...
  * Author: ...
  * Date Contributed: ...
 
-10. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
+11. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
  * Description: <i>Short description of script</i>
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: <i>Repository or hosting site</i>
