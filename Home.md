@@ -98,12 +98,13 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
  * Date Contributed: April 2013
 
 6. **MongoDB conversion scripts** - https://github.com/McGillX/edx-data-research
- * Description: Python Scripts to convert all edX data packages into MongoDB for analysis (still in progress)
- * Link: <a href="https://github.com/McGillX/edx-data-research">McGillX/edx-data-research</a>
+ * Description: Python Scripts to load all edX data packages into MongoDB for analysis
+ * Link: <a href="https://github.com/McGillX/edx-data-research/tree/master/parsing">McGillX/edx-data-research/parsing</a>
  * Repository: McGillX
- * Author: McGillX, added by <a href=
-"https://github.com/petevungoc">Pete Vungoc</a>
- * Date Contributed: July 8, 2014
+ * Authors: McGillX, added by <a href=
+"https://github.com/petevungoc">Pete Vungoc</a>, <a href=
+"https://github.com/ueg1990">Usman Ehtesham Gul</a> 
+ * Date Contributed: October 8, 2014
 
 7. **Course Export Broken Link Checker** - https://github.com/McGillX/utilities/blob/master/scripts/broken_link_detector.py
  * Description: A script to check for dead hyperlinks and images within your course. Extract your *.tar.gz file and run the script specifying the path to your extracted folder. 
