@@ -45,7 +45,7 @@ Tools are divided into three categories, based on how ready they are for public 
  * Date Contributed:  10 Oct 2014
 
 3. **Make course RSS** - https://github.com/pmitros/edxml-tools/blob/master/make_course_rss.py
- * Description: Generate an RSS feed for an edX course. Use from mobile apps! Submit to iTunes and hundreds of other aggregators! Get SEO! See http://podcasts.edx.org/ecfs312x/ for an example.  
+ * Description: Generate an RSS podcast for the videos from an edX course. Use from mobile apps! Submit to iTunes and hundreds of other aggregators! Get SEO! See http://podcasts.edx.org/ecfs312x/ for an example.  
  * Link: <a href="https://github.com/pmitros/edxml-tools/blob/master/make_course_rss.py">https://github.com/pmitros/edxml-tools/blob/master/make_course_rss.py</a>
  * Repository: pmitros
  * Author: http://mitros.org/p
