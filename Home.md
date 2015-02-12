@@ -145,7 +145,10 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
  * Date Contributed: October 8, 2014
 
 10. **OpenEdX Course Test** - https://github.com/mitodl/openedx-course-test
- * Description: A docker container that runs edX's xmodule store to perform checks on courseware.
+ * Description: Builds a docker image of a minimal edx-platform install
+capable of doing several
+[Open Learning XML (OLX)](http://engineering.edx.org/2014/10/open-learning-xml-olx-format/)
+(a.k.a. [Open edX course exports](https://code.edx.org)) content checks and validations
  * Link: [mitodl/openedx-course-test](https://github.com/mitodl/openedx-course-test)
  * Repository: mitodl/openedx-course-test
  * Author: MIT ODL Engineering, added by [Carson Gee](http://carsongee.com)
