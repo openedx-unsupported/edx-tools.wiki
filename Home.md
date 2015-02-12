@@ -144,13 +144,19 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
 "https://github.com/ueg1990">Usman Ehtesham Gul</a> 
  * Date Contributed: October 8, 2014
 
+10. **OpenEdX Course Test** - https://github.com/mitodl/openedx-course-test
+ * Description: A docker container that runs edX's xmodule store to perform checks on courseware.
+ * Link: [mitodl/openedx-course-test](https://github.com/mitodl/openedx-course-test)
+ * Repository: mitodl/openedx-course-test
+ * Author: MIT ODL Engineering, added by [Carson Gee](http://carsongee.com)
+ * Date Contributed: February 12, 2015
+
 10. **Copy and add your tool (YELLOW) here** - http://reposito.ry/path/to/script.py
  * Description: ...
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: ...
  * Author: ...
  * Date Contributed: ...
-
 11. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
  * Description: <i>Short description of script</i>
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
