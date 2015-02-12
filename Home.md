@@ -144,14 +144,14 @@ Unfortunately these have a lot of hardcoding in them, to use you'll need to edit
 "https://github.com/ueg1990">Usman Ehtesham Gul</a> 
  * Date Contributed: October 8, 2014
 
-10. **OpenEdX Course Test** - https://github.com/mitodl/openedx-course-test
+10. **OpenEdX Course Test** - <https://github.com/mitodl/openedx-course-test>
  * Description: Builds a docker image of a minimal edx-platform install
 capable of doing several
 [Open Learning XML (OLX)](http://engineering.edx.org/2014/10/open-learning-xml-olx-format/)
 (a.k.a. [Open edX course exports](https://code.edx.org)) content checks and validations
  * Link: [mitodl/openedx-course-test](https://github.com/mitodl/openedx-course-test)
  * Repository: mitodl/openedx-course-test
- * Author: MIT ODL Engineering, added by [Carson Gee](http://carsongee.com)
+ * Author: [Carson Gee](http://carsongee.com), Engineer, MIT ODL Engineering. Added by Ben Weeks
  * Date Contributed: February 12, 2015
 
 10. **Copy and add your tool (YELLOW) here** - http://reposito.ry/path/to/script.py
