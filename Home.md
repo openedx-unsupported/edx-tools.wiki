@@ -154,13 +154,21 @@ capable of doing several
  * Author: [Carson Gee](http://carsongee.com), Engineer, MIT ODL Engineering. Added by Ben Weeks
  * Date Contributed: February 12, 2015
 
-10. **Copy and add your tool (YELLOW) here** - http://reposito.ry/path/to/script.py
+11. **moocRP: Learning Analytics Platform** - https://github.com/kk415kk/moocRP
+ * Description: A Learning Analytics Platform from UC Berkeley and Zach Pardos, hosted from the Computational Approaches to Human Learning (CAHL) Research (<a href="https://github.com/cahlr">cahlr</a>) page.
+ * Link: <a href="https://github.com/kk415kk/moocRP">moocRP</a>
+ * Repository: moocRP
+ * Author: Kevin Kao and Zachary Pardos
+ * Date Contributed: August 6, 2015
+
+12. **Copy and add your tool (YELLOW) here** - http://reposito.ry/path/to/script.py
  * Description: ...
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: ...
  * Author: ...
  * Date Contributed: ...
-11. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
+
+13. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
  * Description: <i>Short description of script</i>
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: <i>Repository or hosting site</i>
