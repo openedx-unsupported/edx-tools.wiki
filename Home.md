@@ -155,7 +155,7 @@ capable of doing several
  * Date Contributed: February 12, 2015
 
 11. **moocRP: Learning Analytics Platform** - https://github.com/kk415kk/moocRP
- * Description: A Learning Analytics Platform from UC Berkeley and Zach Pardos, hosted from the Computational Approaches to Human Learning (CAHL) Research (<a href="https://github.com/cahlr">cahlr</a>) page.
+ * Description: A Learning Analytics Platform from UC Berkeley, hosted from the Computational Approaches to Human Learning (CAHL) Research (<a href="https://github.com/cahlr">cahlr</a>) page.
  * Link: <a href="https://github.com/kk415kk/moocRP">moocRP</a>
  * Repository: moocRP
  * Author: Kevin Kao and Zachary Pardos
