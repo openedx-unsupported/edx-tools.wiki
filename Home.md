@@ -161,7 +161,7 @@ capable of doing several
  * Author: Kevin Kao and Zachary Pardos
  * Date Contributed: August 6, 2015
 
-12. **MOOCczar: A modular system for managing MOOC research data, and other UQx scripts ** - https://github.com/UQ-UQx/MOOCczar
+12. **MOOCczar: A modular system for managing MOOC research data, and other UQx scripts** - https://github.com/UQ-UQx/MOOCczar
  * Description: MOOCczar: A Data Analytics Platform from University of Queensland for managing MOOC research data. Includes documentation and a Course Report Generator.
  * Link: <a href="https://github.com/UQ-UQx/MOOCczar">MOOCczar</a>
  * Repository: https://github.com/UQ-UQx
