@@ -168,11 +168,11 @@ capable of doing several
  * Author: John Zornig and Aneesha Bakharia
  * Date Contributed: April 23, 2016
 
-13. **ANALYSE: A learning analytics tool ** - https://github.com/analyseuc3m/ANALYSE-v1
+13. **ANALYSE: A learning analytics tool** - https://github.com/analyseuc3m/ANALYSE-v1
  * Description: A learning analytics tool from Universidad Carlos III de Madrid for extending the functionality of Open edX with 12 new visualizations, with different statistics and visualizations high level.
  * Link: <a href="https://github.com/analyseuc3m/ANALYSE-v1">ANALYSE</a>
  * Repository: https://github.com/analyseuc3m/
- * Author: 
+ * Author: https://github.com/analyseuc3m/ANALYSE-v1#developed-by
  * Date Contributed: April 25, 2016
 
 13. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
