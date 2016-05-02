@@ -240,4 +240,3 @@ If you have any questions, please contact <a href="https://github.com/stroilova"
 * description of the edx/edx-tools repository in [[How to Contribute]]
 * edx-code mailing list: https://groups.google.com/forum/#!forum/edx-code
 * openedx-analytics discussion forum: https://groups.google.com/forum/#!forum/openedx-analytics
-* openedx-studio mailing list: https://groups.google.com/forum/#!forum/openedx-studio
