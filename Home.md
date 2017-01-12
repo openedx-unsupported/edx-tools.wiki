@@ -182,7 +182,13 @@ capable of doing several
  * Author: <i>Author's name, github handle, and/or website</i>
  * Date Contributed: <i>Date script was contributed or last updated</i>
 
-
+14. **Data upload to a relational db**-https://github.com/McGillX/C_sharp-code 
+ * Description: C# app to read the tracking logs (and the mongo discussion logs), parse the relevant lines, and upload to a relational db (mysql). 
+ * Link: <a href="mcgillx-research-documentation.readthedocs.io/en/latest/rstfiles/edx_relational_db_migration.html">Documentation</a>
+ * Repository: McGillX
+ * Authors: McGillX, added by <a href=
+"https://github.com/mel374"Melanie Lyman-Abramovitch</a> 
+ * Date Contributed: January 12, 2017
 ----
 
 #### RED -- Advanced
