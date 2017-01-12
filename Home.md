@@ -179,8 +179,7 @@ capable of doing several
  * Description: C# app to read the tracking logs (and the mongo discussion logs), parse the relevant lines, and upload to a relational db (mysql). 
  * Link: <a href="mcgillx-research-documentation.readthedocs.io/en/latest/rstfiles/edx_relational_db_migration.html">Documentation</a>
  * Repository: McGillX
- * Authors: McGillX, added by <a href=
-"https://github.com/mel374"Melanie Lyman-Abramovitch"</a> 
+ * Authors: McGillX, added by <a href="https://github.com/mel374">Melanie Lyman-Abramovitch</a> 
  * Date Contributed: January 12, 2017
 
 14. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
