@@ -51,12 +51,12 @@ Tools are divided into three categories, based on how ready they are for public 
  * Author: http://mitros.org/p
  * Date Contributed:  10 Oct 2014
 
-4. **Copy and add your tool (GREEN) here** - http://reposito.ry/path/to/script.py
- * Description: ...
- * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
- * Repository: ...
- * Author: ...
- * Date Contributed: ...
+4. **Course Content Reader** - https://github.com/zhenzhai/edX_CourseContentReader
+ * Description: Generate a detail README.md file to describe the course content exported from edX.
+ * Link: <a href="https://github.com/zhenzhai/edX_CourseContentReader/blob/master/makeDoc.py">makeDoc.py</a>
+ * Repository: <a href="https://github.com/zhenzhai">zhenzhai</a>
+ * Author: Zhen Zhai
+ * Date Contributed: Sep 7, 2017
 
 10. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
  * Description: <i>Short description of script</i>
