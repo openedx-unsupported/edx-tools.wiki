@@ -37,35 +37,35 @@ Tools are divided into three categories, based on how ready they are for public 
  * Author: http://mitros.org/p
  * Date Contributed:  26 Feb 2014
 
-3. **Clean Studio XML** - https://github.com/pmitros/edxml-tools/blob/master/clean_studio_xml.py
+4. **Clean Studio XML** - https://github.com/pmitros/edxml-tools/blob/master/clean_studio_xml.py
  * Description: Converts ugly Studio edXML/OLX to pretty edXML/OLX. New XML imports just fine, but replaces Studio hashes with nice names, pretty-prints JSON, and merges many little XML files into a more manageable number of files. Note that url_names should *not* be changed mid-run (everything else it does is okay). 
  * Link: <a href="https://github.com/pmitros/edxml-tools/blob/master/clean_studio_xml.py">https://github.com/pmitros/edxml-tools/blob/master/clean_studio_xml.py</a>
  * Repository: pmitros
  * Author: http://mitros.org/p
  * Date Contributed:  10 Oct 2014
 
-3. **Make course RSS** - https://github.com/pmitros/edxml-tools/blob/master/make_course_rss.py
+5. **Make course RSS** - https://github.com/pmitros/edxml-tools/blob/master/make_course_rss.py
  * Description: Generate an RSS podcast for the videos from an edX course. Use from mobile apps! Submit to iTunes and hundreds of other aggregators! Get SEO! See http://podcasts.edx.org/ecfs312x/ for an example.  
  * Link: <a href="https://github.com/pmitros/edxml-tools/blob/master/make_course_rss.py">https://github.com/pmitros/edxml-tools/blob/master/make_course_rss.py</a>
  * Repository: pmitros
  * Author: http://mitros.org/p
  * Date Contributed:  10 Oct 2014
 
-4. **Course Content Reader** - https://github.com/zhenzhai/edX_CourseContentReader
+6. **Course Content Reader** - https://github.com/zhenzhai/edX_CourseContentReader
  * Description: Generate a detail README.md file to describe the course content exported from edX.
  * Link: <a href="https://github.com/zhenzhai/edX_CourseContentReader/blob/master/makeDoc.py">makeDoc.py</a>
  * Repository: <a href="https://github.com/zhenzhai">zhenzhai</a>
  * Author: Zhen Zhai
  * Date Contributed: Sep 7, 2017
 
-10. **Test Result Summarizer**
+7. **Test Result Summarizer**
  * Description: <i>Summarizes the results of an edx-platform Jenkins test run.</i>
  * Link: <a href="https://github.com/edx/edx-tools/blob/master/test-reports/summarize_test_results.py">summarize_test_results.py</a>
  * Repository: <a href="https://github.com/edx/edx-tools">edx-tools</a>
  * Author: <i>@doctoryes</i>
  * Date Contributed: <i>Oct 3, 2017</i>
 
-10. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
+#. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
  * Description: <i>Short description of script</i>
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
  * Repository: <i>Repository or hosting site</i>
