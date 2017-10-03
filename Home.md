@@ -58,6 +58,13 @@ Tools are divided into three categories, based on how ready they are for public 
  * Author: Zhen Zhai
  * Date Contributed: Sep 7, 2017
 
+10. **Test Result Summarizer**
+ * Description: <i>Summarizes the results of an edx-platform Jenkins test run.</i>
+ * Link: <a href="https://github.com/edx/edx-tools/blob/master/test-reports/summarize_test_results.py">summarize_test_results.py</a>
+ * Repository: <a href="https://github.com/edx/edx-tools">edx-tools</a>
+ * Author: <i>@doctoryes</i>
+ * Date Contributed: <i>Oct 3, 2017</i>
+
 10. **<i>Name of Tool</i>** - http://reposito.ry/path/to/script.py
  * Description: <i>Short description of script</i>
  * Link: <a href="http://reposito.ry/path/to/script.py">script.py</a>
